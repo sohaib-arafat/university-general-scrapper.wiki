@@ -47,4 +47,5 @@ To us this scrapers collection, follow these steps:
 6. **Palestine Polytechnic University**
 
 ## Dependencies
-1.**Puppeteer**
+1. **Puppeteer**
+2. **Firebase Admin SDK**
