@@ -49,3 +49,6 @@ To us this scrapers collection, follow these steps:
 ## Dependencies
 1. **Puppeteer**
 2. **Firebase Admin SDK**
+
+## License
+**This project is licensed under the [MIT License](https://chat.openai.com/c/LICENSE).**
