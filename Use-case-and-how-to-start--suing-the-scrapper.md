@@ -30,6 +30,7 @@ To us this scrapers collection, follow these steps:
 5.**Run the Scraper:**
    ```bash
       node file_name.js
+
 6. **Provide The Major/Program Link**
    The scrapper will prompt to enter the link (The page language should be in English ,the scrapper will navigate to the Arabic page automatically.
 
