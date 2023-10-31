@@ -24,12 +24,12 @@ To us this scrapers collection, follow these steps:
 3. **Open the Scrapers File:**
    Open the scraper file corresponding to the university you want to scarp.
 
-4.**Adjust Faculty/School:**
+4. **Adjust Faculty/School:**
    Locate the section for changing the faculty/school and make the necessary adjustments.
 
-5.**Run the Scraper:**
+5. **Run the Scraper:**
    ```bash
-      node file_name.js
+    node filename.js
 
 6. **Provide The Major/Program Link**
    The scrapper will prompt to enter the link (The page language should be in English ,the scrapper will navigate to the Arabic page automatically.
@@ -37,14 +37,14 @@ To us this scrapers collection, follow these steps:
 7.**Validate The Data**
   After the scrapper is done it will prompt to ask if it should add the data to the database or not.
 
-##Supported Universities
+## Supported Universities
 
-1.**An-Najah National University**
-2.**Birzeit University**
-3.**Arab American University - Jenin**
-4.**Palestine Technical University – Kadoorie**
-5.**Bethlehem University**
-6.**Palestine Polytechnic University**
+1. **An-Najah National University**
+2. **Birzeit University**
+3. **Arab American University - Jenin**
+4. **Palestine Technical University – Kadoorie**
+5. **Bethlehem University**
+6. **Palestine Polytechnic University**
 
-##Dependencies
+## Dependencies
 1.**Puppeteer**
