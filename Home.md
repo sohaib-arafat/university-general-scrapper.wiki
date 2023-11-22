@@ -45,10 +45,11 @@ To us this scrapers collection, follow these steps:
 4. **Palestine Technical University – Kadoorie**
 5. **Bethlehem University**
 6. **Palestine Polytechnic University**
+7. **Hebron University**
 
 ## Dependencies
 1. **Puppeteer**
 2. **Firebase Admin SDK**
 
 ## License
-**This project is licensed under the [MIT License](https://chat.openai.com/c/LICENSE).**
+**This project is licensed under the [MIT License](https://opensource.org/license/mit/).**
